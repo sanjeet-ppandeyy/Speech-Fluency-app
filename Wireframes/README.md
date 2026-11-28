@@ -1,83 +1,71 @@
-# Wireframes – Speech Fluency Application
+# Wireframes – Speech Fluency iOS App
 
 ## 1. Overview
 
-This repository documents the wireframing process of our Speech Fluency Application. The wireframes were designed to define the application's layout, navigation, functionality, and user experience before proceeding to high-fidelity UI design and development.
+This folder documents the wireframing process of our Speech Fluency iOS App. The wireframes were created to plan the screen layouts, navigation, functionality, and user experience before developing the final UI.
 
-The project consists of approximately 60 screens covering onboarding, daily practice, speech exercises, story mode, progress tracking, and difficult-word practice.
+The iOS app consists of approximately 60 screens covering onboarding, speech practice, breathing exercises, story mode, daily tasks, progress tracking, and difficult-word practice.
 
 ## 2. Objectives
 
-- Plan the layout and structure of application screens.
-- Define the placement of UI components.
-- Establish navigation between different features.
+- Plan the layout and structure of iOS app screens.
+- Define the placement of mobile UI components.
+- Establish navigation between different screens.
 - Visualize user interactions and workflows.
-- Improve usability before development.
-- Create a foundation for the final UI design.
+- Improve usability and user experience.
+- Create a foundation for the final iOS UI design and development.
 
 ## 3. Design Tool
 
 **Tool:** Figma
 
-[View Complete Wireframes and UI Design in Figma](https://www.figma.com/design/wrTQbAx9MkvEr6nzdqTRLi/Team-22-Dr.Vinod-Kumar-?node-id=0-1&p=f&t=YijFQqOiVSlZulBb-0)
+[View Complete iOS App Wireframes and UI Design in Figma](https://www.figma.com/design/wrTQbAx9MkvEr6nzdqTRLi/Team-22-Dr.Vinod-Kumar-?node-id=0-1&p=f&t=YijFQqOiVSlZulBb-0)
 
 ---
 
-# 4. Wireframe Screens
+# 4. iOS App Wireframe Screens
 
-## 4.1 Onboarding
+## 4.1 Onboarding Screen
 
-The onboarding screen introduces users to the application and provides an entry point to the speech fluency practice experience.
+Introduces users to the Speech Fluency iOS app and guides them into the app experience.
 
-![Onboarding Screen](<Onbording screen.jpeg>)
+![Onboarding Screen](<Onboarding screen.jpeg>)
 
----
+## 4.2 Home Screen
 
-## 4.2 Home Dashboard
+The main screen of the iOS app, providing navigation to different speech fluency features and practice activities.
 
-The home screen acts as the main navigation hub, providing access to the application's primary features and activities.
+![Home Screen](<HomeTab screen.jpeg>)
 
-![Home Dashboard](<HomeTab screen.jpeg>)
+## 4.3 Daily Tasks Screen
 
----
+Displays daily speech practice activities and helps users maintain a consistent practice routine.
 
-## 4.3 Daily Task
+![Daily Tasks Screen](<DailyTask Screen.jpeg>)
 
-The daily task screen helps users follow their practice routine and engage with recommended daily activities.
+## 4.4 Speech Practice Screen
 
-![Daily Task Screen](<DailyTask Screen.jpeg>)
+Provides access to speech exercises designed to help users practice speaking and improve fluency.
 
----
+![Speech Practice Screen](<PracticeTab screen.jpeg>)
 
-## 4.4 Speech Practice
+## 4.5 Story Mode Screen
 
-The practice section provides access to speech exercises and activities designed to help users improve their speaking fluency.
+Allows users to practice speech through interactive stories, listening, and reading activities.
 
-![Practice Screen](<PracticeTab screen.jpeg>)
+![Story Mode Screen](<StoryPractice screen.jpeg>)
 
----
+## 4.6 Progress Tracking Screen
 
-## 4.5 Story Mode
+Displays speech practice progress and performance-related information to help users track their improvement.
 
-Story Mode allows users to practice speaking through stories, listening activities, and reading exercises.
+![Progress Tracking Screen](<ProgressTab Screen.jpeg>)
 
-![Story Practice Screen](<StoryPractice screen.jpeg>)
+## 4.7 Difficult Words Screen
 
----
+Allows users to revisit challenging words and practice them to improve their speaking fluency.
 
-## 4.6 Progress Tracking
-
-The progress screen allows users to monitor their speech practice and review their progress over time.
-
-![Progress Screen](<ProgressTab Screen.jpeg>)
-
----
-
-## 4.7 Difficult Word Practice
-
-This screen focuses on challenging words identified during practice, allowing users to revisit and practice words they find difficult.
-
-![Difficult Word Screen](<HardWord screen.jpeg>)
+![Difficult Words Screen](<HardWord screen.jpeg>)
 
 ---
 
@@ -89,7 +77,7 @@ This screen focuses on challenging words identified during practice, allowing us
 4. User flow creation
 5. Low-fidelity wireframing
 6. Wireframe review and refinement
-7. High-fidelity UI design
+7. High-fidelity iOS UI design
 
 ---
 
@@ -99,11 +87,11 @@ This screen focuses on challenging words identified during practice, allowing us
 - [x] Information Architecture
 - [x] User Flow
 - [x] Wireframing
-- [ ] High-Fidelity UI Design
-- [ ] Development
+- [ ] High-Fidelity iOS UI Design
+- [ ] iOS App Development
 
 ---
 
-## 7. Conclusion
+# 7. Conclusion
 
-The wireframing process helped us visualize the structure of the application, organize its functionalities, and establish navigation between screens. These wireframes serve as the foundation for the final UI design and application development.
+The wireframing process helped us plan the structure, navigation, and user interactions of our Speech Fluency iOS app. These wireframes serve as the foundation for the final mobile UI design and iOS development.
