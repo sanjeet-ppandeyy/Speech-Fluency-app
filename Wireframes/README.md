@@ -1,31 +1,28 @@
 # Wireframing
 
 ## Overview
-This folder contains the low-fidelity wireframes created during the UI/UX design process of our Speech Fluency Application.
-
-Wireframes were created to plan the layout, structure, navigation, and functionality of the application before moving to the final UI design.
+This folder contains the wireframing documentation for our Speech Fluency Application. Wireframes were created to plan the screen layouts, navigation, and user interactions before final UI design and development.
 
 ## Objectives
-- Plan the layout of each screen.
-- Define the placement of UI elements.
-- Design a clear navigation flow.
-- Improve usability.
-- Visualize the application before development.
+- Plan screen layouts and content hierarchy.
+- Define placement of UI components.
+- Establish navigation between screens.
+- Visualize user interactions.
+- Improve usability before development.
 
-## Wireframing Process
-1. Identify the required screens.
-2. Define the content and functionality of each screen.
-3. Create low-fidelity layouts.
-4. Connect screens according to user flows.
-5. Review and improve the layouts.
+## Figma Design
 
-## Screens
-Wireframe screenshots will be added here.
+All design work, wireframes, and application screens are available in Figma.
 
-## Design Tool
-Figma
+[🔗 View Project in Figma](https://www.figma.com/design/wrTQbAx9MkvEr6nzdqTRLi/Team-22-Dr.Vinod-Kumar-?node-id=0-1&p=f&t=YijFQqOiVSlZulBb-0)
+
+## Wireframe Screenshots
+Screenshots of the wireframes will be added below.
 
 ## Status
-- [ ] Low-fidelity wireframes
-- [ ] Wireframe review
-- [ ] Final UI design
+- [x] Card Sorting
+- [x] Information Architecture
+- [x] User Flow
+- [x] Wireframing
+- [ ] High-Fidelity UI Design
+- [ ] Development
