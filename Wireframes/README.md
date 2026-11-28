@@ -29,7 +29,7 @@ The project consists of approximately 60 screens covering onboarding, daily prac
 
 The onboarding screen introduces users to the application and provides an entry point to the speech fluency practice experience.
 
-![Onboarding Screen](<Onboarding screen.jpeg>)
+![Onboarding Screen](<Onbording screen.jpeg>)
 
 ---
 
