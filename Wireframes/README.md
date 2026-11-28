@@ -29,7 +29,7 @@ The iOS app consists of approximately 60 screens covering onboarding, speech pra
 
 Introduces users to the Speech Fluency iOS app and guides them into the app experience.
 
-![Onboarding Screen](<Wireframes/Onbording screen.jpeg>)
+![Onboarding Screen](<Onbording screen.jpeg>)
 
 ## 4.2 Home Screen
 
