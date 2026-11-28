@@ -39,9 +39,6 @@ All design work, wireframes, and application screens are available in Figma.
 ### Progress Tracking
 ![Progress Screen](<ProgressTab Screen.jpeg>)
 
-### Difficult Words
-![Hard Word Screen](<HardWord screen.jpeg>)
-
 ## Status
 - [x] Card Sorting
 - [x] Information Architecture
